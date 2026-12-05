@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-04T04:12:28.505936+00:00",
+ "generated": "2026-12-05T11:52:43.363420+00:00",
  "columbus_version": "0.1.0",
  "jobs": [
   {
    "job": "cad",
-   "dataset_id": 95,
+   "dataset_id": 97,
    "status": "succeeded",
-   "detail": "v35, 3202 records"
+   "detail": "v36, 3202 records"
   },
   {
    "job": "horizons",
-   "dataset_id": 96,
+   "dataset_id": 98,
    "status": "succeeded",
-   "detail": "v35, 7716 records"
+   "detail": "v36, 7715 records"
   }
  ],
  "datasets": [
@@ -25,16 +25,16 @@
   },
   {
    "source": "cad",
-   "current_version": 35,
-   "current_finished_at": "2026-12-04T04:12:09.914860",
+   "current_version": 36,
+   "current_finished_at": "2026-12-05T11:52:25.497871",
    "current_records": 3202,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons",
-   "current_version": 35,
-   "current_finished_at": "2026-12-04T04:12:27.912085",
-   "current_records": 7716,
+   "current_version": 36,
+   "current_finished_at": "2026-12-05T11:52:43.036690",
+   "current_records": 7715,
    "latest_status": "succeeded"
   },
   {
