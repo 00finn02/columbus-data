@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-06T11:49:54.872178+00:00",
+ "updated": "2026-12-07T13:16:56.432147+00:00",
  "storage": "release asset `state-latest` (state.tar.gz: SQLite database + local storage)",
  "datasets": [
   {
    "source": "sbdb",
-   "current_version": 6,
-   "current_finished_at": "2026-11-30T13:31:25.738752",
+   "current_version": 7,
+   "current_finished_at": "2026-12-07T13:15:10.567394",
    "current_records": 536,
    "latest_status": "succeeded"
   },
   {
    "source": "cad",
-   "current_version": 37,
-   "current_finished_at": "2026-12-06T11:49:17.609071",
-   "current_records": 3202,
+   "current_version": 38,
+   "current_finished_at": "2026-12-07T13:15:15.742789",
+   "current_records": 3205,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons",
-   "current_version": 37,
-   "current_finished_at": "2026-12-06T11:49:35.216066",
-   "current_records": 7714,
+   "current_version": 38,
+   "current_finished_at": "2026-12-07T13:15:33.391145",
+   "current_records": 7713,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons_elements",
-   "current_version": 6,
-   "current_finished_at": "2026-11-30T13:31:49.620417",
+   "current_version": 7,
+   "current_finished_at": "2026-12-07T13:15:33.409980",
    "current_records": 0,
    "latest_status": "succeeded"
   },
   {
    "source": "nhats",
-   "current_version": 6,
-   "current_finished_at": "2026-11-30T13:31:29.993451",
-   "current_records": 7242,
+   "current_version": 7,
+   "current_finished_at": "2026-12-07T13:15:13.495097",
+   "current_records": 7259,
    "latest_status": "succeeded"
   },
   {
@@ -46,8 +46,8 @@
   },
   {
    "source": "reach",
-   "current_version": 6,
-   "current_finished_at": "2026-11-30T13:33:35.657026",
+   "current_version": 7,
+   "current_finished_at": "2026-12-07T13:16:36.230434",
    "current_records": 327,
    "latest_status": "succeeded"
   },
@@ -61,7 +61,7 @@
  ],
  "state_archive": {
   "file": "state.tar.gz",
-  "bytes": 125723459,
-  "sha256": "476e7b045abf55e612677ef1499e739994cdd7a9aaac54ee8bd1f30500c26bc8"
+  "bytes": 127880561,
+  "sha256": "4fe5152311d1d8dac5c1f38aba0d5d3f154a32db8f3d7e7d9a31a4cd45155776"
  }
 }
