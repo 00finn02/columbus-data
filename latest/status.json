@@ -1,42 +1,18 @@
 {
- "generated": "2026-12-07T13:16:36.459258+00:00",
+ "generated": "2026-12-08T14:20:00.462478+00:00",
  "columbus_version": "0.1.0",
  "jobs": [
   {
-   "job": "sbdb",
-   "dataset_id": 101,
-   "status": "succeeded",
-   "detail": "v7, 536 records"
-  },
-  {
-   "job": "nhats",
-   "dataset_id": 102,
-   "status": "succeeded",
-   "detail": "v7, 7259 records"
-  },
-  {
    "job": "cad",
-   "dataset_id": 103,
+   "dataset_id": 107,
    "status": "succeeded",
-   "detail": "v38, 3205 records"
+   "detail": "v39, 3213 records"
   },
   {
    "job": "horizons",
-   "dataset_id": 104,
+   "dataset_id": 108,
    "status": "succeeded",
-   "detail": "v38, 7713 records"
-  },
-  {
-   "job": "horizons-elements",
-   "dataset_id": 105,
-   "status": "succeeded",
-   "detail": "v7, 0 records"
-  },
-  {
-   "job": "reach",
-   "dataset_id": 106,
-   "status": "succeeded",
-   "detail": "v7, 327 records"
+   "detail": "v39, 7712 records"
   }
  ],
  "datasets": [
@@ -49,16 +25,16 @@
   },
   {
    "source": "cad",
-   "current_version": 38,
-   "current_finished_at": "2026-12-07T13:15:15.742789",
-   "current_records": 3205,
+   "current_version": 39,
+   "current_finished_at": "2026-12-08T14:19:42.079830",
+   "current_records": 3213,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons",
-   "current_version": 38,
-   "current_finished_at": "2026-12-07T13:15:33.391145",
-   "current_records": 7713,
+   "current_version": 39,
+   "current_finished_at": "2026-12-08T14:20:00.157842",
+   "current_records": 7712,
    "latest_status": "succeeded"
   },
   {
