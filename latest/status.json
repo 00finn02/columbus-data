@@ -1,54 +1,78 @@
 {
- "generated": "2026-12-13T17:32:50.090614+00:00",
+ "generated": "2026-12-14T19:06:44.790033+00:00",
  "columbus_version": "0.1.0",
  "jobs": [
   {
-   "job": "cad",
-   "dataset_id": 117,
+   "job": "sbdb",
+   "dataset_id": 119,
    "status": "succeeded",
-   "detail": "v44, 3206 records"
+   "detail": "v8, 536 records"
+  },
+  {
+   "job": "nhats",
+   "dataset_id": 120,
+   "status": "succeeded",
+   "detail": "v8, 7269 records"
+  },
+  {
+   "job": "cad",
+   "dataset_id": 121,
+   "status": "succeeded",
+   "detail": "v45, 3203 records"
   },
   {
    "job": "horizons",
-   "dataset_id": 118,
+   "dataset_id": 122,
    "status": "succeeded",
-   "detail": "v44, 7707 records"
+   "detail": "v45, 7706 records"
+  },
+  {
+   "job": "horizons-elements",
+   "dataset_id": 123,
+   "status": "succeeded",
+   "detail": "v8, 0 records"
+  },
+  {
+   "job": "reach",
+   "dataset_id": 124,
+   "status": "succeeded",
+   "detail": "v8, 327 records"
   }
  ],
  "datasets": [
   {
    "source": "sbdb",
-   "current_version": 7,
-   "current_finished_at": "2026-12-07T13:15:10.567394",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:35.470788",
    "current_records": 536,
    "latest_status": "succeeded"
   },
   {
    "source": "cad",
-   "current_version": 44,
-   "current_finished_at": "2026-12-13T17:32:31.804634",
-   "current_records": 3206,
+   "current_version": 45,
+   "current_finished_at": "2026-12-14T19:04:40.978640",
+   "current_records": 3203,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons",
-   "current_version": 44,
-   "current_finished_at": "2026-12-13T17:32:49.743594",
-   "current_records": 7707,
+   "current_version": 45,
+   "current_finished_at": "2026-12-14T19:04:59.240332",
+   "current_records": 7706,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons_elements",
-   "current_version": 7,
-   "current_finished_at": "2026-12-07T13:15:33.409980",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:59.256965",
    "current_records": 0,
    "latest_status": "succeeded"
   },
   {
    "source": "nhats",
-   "current_version": 7,
-   "current_finished_at": "2026-12-07T13:15:13.495097",
-   "current_records": 7259,
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:39.109299",
+   "current_records": 7269,
    "latest_status": "succeeded"
   },
   {
@@ -60,8 +84,8 @@
   },
   {
    "source": "reach",
-   "current_version": 7,
-   "current_finished_at": "2026-12-07T13:16:36.230434",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:06:44.367475",
    "current_records": 327,
    "latest_status": "succeeded"
   },
