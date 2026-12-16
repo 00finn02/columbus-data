@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:59:56.058338+00:00",
+ "updated": "2026-12-16T14:18:27.769531+00:00",
  "storage": "release asset `state-latest` (state.tar.gz: SQLite database + local storage)",
  "datasets": [
   {
@@ -11,16 +11,16 @@
   },
   {
    "source": "cad",
-   "current_version": 46,
-   "current_finished_at": "2026-12-15T22:59:14.996033",
+   "current_version": 47,
+   "current_finished_at": "2026-12-16T14:17:50.456608",
    "current_records": 3228,
    "latest_status": "succeeded"
   },
   {
    "source": "horizons",
-   "current_version": 46,
-   "current_finished_at": "2026-12-15T22:59:32.910826",
-   "current_records": 7705,
+   "current_version": 47,
+   "current_finished_at": "2026-12-16T14:18:08.833381",
+   "current_records": 7704,
    "latest_status": "succeeded"
   },
   {
@@ -61,7 +61,7 @@
  ],
  "state_archive": {
   "file": "state.tar.gz",
-  "bytes": 135937219,
-  "sha256": "f108e87e4afe6d760c9e3a8061180ae71da283cc243b4d50756d59e42d35f943"
+  "bytes": 136775063,
+  "sha256": "d881010e154a6ae1b05d4ea9c95ac7bf29fc0fbd3c04c6962f726a5d36fce873"
  }
 }
