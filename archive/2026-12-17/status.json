@@ -1,0 +1,87 @@
+{
+ "generated": "2026-12-17T09:44:19.528950+00:00",
+ "columbus_version": "0.1.0",
+ "jobs": [
+  {
+   "job": "cad",
+   "dataset_id": 129,
+   "status": "succeeded",
+   "detail": "v48, 3230 records"
+  },
+  {
+   "job": "horizons",
+   "dataset_id": 130,
+   "status": "succeeded",
+   "detail": "v48, 7703 records"
+  }
+ ],
+ "datasets": [
+  {
+   "source": "sbdb",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:35.470788",
+   "current_records": 536,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "cad",
+   "current_version": 48,
+   "current_finished_at": "2026-12-17T09:44:01.097274",
+   "current_records": 3230,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "horizons",
+   "current_version": 48,
+   "current_finished_at": "2026-12-17T09:44:19.173772",
+   "current_records": 7703,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "horizons_elements",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:59.256965",
+   "current_records": 0,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "nhats",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:04:39.109299",
+   "current_records": 7269,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "pgda_lola",
+   "current_version": 1,
+   "current_finished_at": "2026-11-01T00:07:42.572393",
+   "current_records": 1,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "reach",
+   "current_version": 8,
+   "current_finished_at": "2026-12-14T19:06:44.367475",
+   "current_records": 327,
+   "latest_status": "succeeded"
+  },
+  {
+   "source": "moon_layers",
+   "current_version": 1,
+   "current_finished_at": "2026-11-01T01:40:37.026231",
+   "current_records": 1700416,
+   "latest_status": "succeeded"
+  }
+ ],
+ "files": [
+  "catalogue.csv",
+  "catalogue.provenance.json",
+  "spacecraft.json",
+  "heightmap_shackleton.png",
+  "heightmap_shackleton.json",
+  "heightmap_shackleton_layers.png",
+  "heightmap_shackleton_layers.json",
+  "heightmap_shackleton_psr.png"
+ ],
+ "skipped": {}
+}
