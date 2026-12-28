@@ -41,15 +41,15 @@ never estimated. A run whose plausibility checks fail publishes nothing.
 
 LICENCE PLACEHOLDER - to be decided. The upstream terms of the sources above apply to the data.
 
-## Data state (run 2026-12-27T10:12:23.433261+00:00)
+## Data state (run 2026-12-28T11:22:22.504995+00:00)
 
 | source | version | finished (UTC) | records | newest run |
 |---|---|---|---|---|
-| sbdb | 9 | 2026-12-21T10:28:36.655180 | 537 | succeeded |
-| cad | 58 | 2026-12-27T10:12:04.677611 | 3232 | succeeded |
-| horizons | 58 | 2026-12-27T10:12:22.962436 | 7693 | succeeded |
-| horizons_elements | 9 | 2026-12-21T10:28:59.764175 | 0 | succeeded |
-| nhats | 9 | 2026-12-21T10:28:39.697692 | 7292 | succeeded |
+| sbdb | 10 | 2026-12-28T11:20:49.508790 | 537 | succeeded |
+| cad | 59 | 2026-12-28T11:20:55.903950 | 3235 | succeeded |
+| horizons | 59 | 2026-12-28T11:21:14.220469 | 7692 | succeeded |
+| horizons_elements | 10 | 2026-12-28T11:21:14.244319 | 0 | succeeded |
+| nhats | 10 | 2026-12-28T11:20:53.376348 | 7303 | succeeded |
 | pgda_lola | 1 | 2026-11-01T00:07:42.572393 | 1 | succeeded |
-| reach | 9 | 2026-12-21T10:29:51.051099 | 327 | succeeded |
+| reach | 10 | 2026-12-28T11:22:22.191455 | 327 | succeeded |
 | moon_layers | 1 | 2026-11-01T01:40:37.026231 | 1700416 | succeeded |
