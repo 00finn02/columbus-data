@@ -41,13 +41,13 @@ never estimated. A run whose plausibility checks fail publishes nothing.
 
 LICENCE PLACEHOLDER - to be decided. The upstream terms of the sources above apply to the data.
 
-## Data state (run 2026-12-31T10:46:54.869236+00:00)
+## Data state (run 2027-01-01T10:59:17.607139+00:00)
 
 | source | version | finished (UTC) | records | newest run |
 |---|---|---|---|---|
 | sbdb | 10 | 2026-12-28T11:20:49.508790 | 537 | succeeded |
-| cad | 62 | 2026-12-31T10:46:36.711284 | 3234 | succeeded |
-| horizons | 62 | 2026-12-31T10:46:54.587572 | 7689 | succeeded |
+| cad | 63 | 2027-01-01T10:58:59.326307 | 3238 | succeeded |
+| horizons | 63 | 2027-01-01T10:59:17.151921 | 7688 | succeeded |
 | horizons_elements | 10 | 2026-12-28T11:21:14.244319 | 0 | succeeded |
 | nhats | 10 | 2026-12-28T11:20:53.376348 | 7303 | succeeded |
 | pgda_lola | 1 | 2026-11-01T00:07:42.572393 | 1 | succeeded |
